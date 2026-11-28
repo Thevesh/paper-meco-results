@@ -2495,7 +2495,7 @@ date,election,state,seat,ballot_order,candidate_uid,name_on_ballot,name,sex,ethn
 1986-08-02,GE-07,Sarawak,P.162 Lubok Antu,1,HVZFY,Dawi B. Drahman,Dawi bin Drahman,M,Bumi Sarawak,34,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,4161,44.47413424540402,2,lost
 1986-08-02,GE-07,Sarawak,P.162 Lubok Antu,2,NZNP7,Andrew Janggi Muyang,Andrew Janggi anak Muyang,M,Bumi Sarawak,39,BN,049-PBDS,PBDS,001-BN,BN,5195,55.52586575459598,1,won
 1986-08-02,GE-07,Sarawak,P.163 Betong,1,N9NJ7,Wilfred Gomeze Ak Azarias Malong,Wilfred Gomeze anak Azarias Malong,M,Bumi Sarawak,-1,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,2433,19.83693436608235,2,lost
-1986-08-02,GE-07,Sarawak,P.163 Betong,2,RQBMG,Douglas Uggah Embas,Douglas Uggah Embas,M,Bumi Sarawak,30,BN,029-PBB,PBB,001-BN,BN,8052,65.65022421524664,1,won
+1986-08-02,GE-07,Sarawak,P.163 Betong,2,RQBMG,Douglas Uggah Embas,Douglas Uggah Embas,M,Bumi Sarawak,31,BN,029-PBB,PBB,001-BN,BN,8052,65.65022421524664,1,won
 1986-08-02,GE-07,Sarawak,P.163 Betong,3,W51PS,George Dennis Ningkan,George Dennis Ningkan,M,Bumi Sarawak,49,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,1780,14.512841418671016,3,lost
 1986-08-02,GE-07,Sarawak,P.164 Saratok,1,ZXQV2,John Antau Ak Linggang,John Antau anak Linggang,M,Bumi Sarawak,38,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,5639,44.5242795104619,2,lost
 1986-08-02,GE-07,Sarawak,P.164 Saratok,2,S2BPG,Datuk Peter Tinggom Annak Kamarau,Peter Tinggom anak Kamarau,M,Bumi Sarawak,62,BN,015-SNAP,SNAP,001-BN,BN,6367,50.272404263718904,1,won
@@ -2899,7 +2899,7 @@ date,election,state,seat,ballot_order,candidate_uid,name_on_ballot,name,sex,ethn
 1990-10-20,GE-08,Sarawak,P.164 Lubok Antu,1,BHEK7,Jawah Garang,Jawah anak Gerang,M,Bumi Sarawak,36,BN,049-PBDS,PBDS,001-BN,BN,0,,1,won_uncontested
 1990-10-20,GE-08,Sarawak,P.165 Betong,1,AMX98,David Impi,David anak Impi,M,Bumi Sarawak,-1,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,1007,8.26086956521739,3,lost_deposit
 1990-10-20,GE-08,Sarawak,P.165 Betong,2,EZ4NG,Musa B Jamaluddin,Musa bin Jamaluddin,M,Bumi Sarawak,-1,PERMAS,058-PERMAS,PERMAS,000-ALONE,ALONE,2005,16.447908121410993,2,lost
-1990-10-20,GE-08,Sarawak,P.165 Betong,3,RQBMG,Douglas Uggah Embas,Douglas Uggah Embas,M,Bumi Sarawak,34,BN,029-PBB,PBB,001-BN,BN,9178,75.29122231337162,1,won
+1990-10-20,GE-08,Sarawak,P.165 Betong,3,RQBMG,Douglas Uggah Embas,Douglas Uggah Embas,M,Bumi Sarawak,35,BN,029-PBB,PBB,001-BN,BN,9178,75.29122231337162,1,won
 1990-10-20,GE-08,Sarawak,P.166 Saratok,1,S2BPG,Datuk Peter Tinggom Ak Kamarau,Peter Tinggom anak Kamarau,M,Bumi Sarawak,66,BN,015-SNAP,SNAP,001-BN,BN,9551,60.15620079360081,1,won
 1990-10-20,GE-08,Sarawak,P.166 Saratok,2,JCTQS,Barudi Ak Linggong,Barudi anak Linggong (Berendam),M,Bumi Sarawak,36,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,639,4.024689802859482,3,lost_deposit
 1990-10-20,GE-08,Sarawak,P.166 Saratok,3,NTGT2,Gerijih Ak Tabor,Gerijih anak Tabor,M,Bumi Sarawak,33,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,293,1.8454367953643636,4,lost_deposit
@@ -3337,7 +3337,7 @@ date,election,state,seat,ballot_order,candidate_uid,name_on_ballot,name,sex,ethn
 1995-04-24,GE-09,Sarawak,P.175 Sri Aman,1,58ZPW,Jimmy Lim @ Jimmy Donald,Jimmy Lim (Jimmy Donald),M,Chinese,50,BN,049-PBDS,PBDS,001-BN,BN,11017,67.88883411387725,1,won
 1995-04-24,GE-09,Sarawak,P.175 Sri Aman,2,92PPJ,Jacob Ak Emang @ Imang,Jacob anak Imang,M,Bumi Sarawak,56,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,5211,32.11116588612275,2,lost
 1995-04-24,GE-09,Sarawak,P.176 Lubok Antu,1,BHEK7,Jawah Anak Garang,Jawah anak Gerang,M,Bumi Sarawak,41,BN,049-PBDS,PBDS,001-BN,BN,0,,1,won_uncontested
-1995-04-24,GE-09,Sarawak,P.177 Betong,1,RQBMG,Douglas Unggah Embas,Douglas Uggah Embas,M,Bumi Sarawak,39,BN,029-PBB,PBB,001-BN,BN,0,,1,won_uncontested
+1995-04-24,GE-09,Sarawak,P.177 Betong,1,RQBMG,Douglas Unggah Embas,Douglas Uggah Embas,M,Bumi Sarawak,40,BN,029-PBB,PBB,001-BN,BN,0,,1,won_uncontested
 1995-04-24,GE-09,Sarawak,P.178 Saratok,1,S2BPG,Peter Tinggom Anak Kamarau,Peter Tinggom anak Kamarau,M,Bumi Sarawak,71,BN,015-SNAP,SNAP,001-BN,BN,10115,64.6945954589063,1,won
 1995-04-24,GE-09,Sarawak,P.178 Saratok,2,F7CQ0,Haji Wan Zainal Abidin B. Wan Senusi,Wan Zainal Abidin bin Wan Senusi,M,Bumi Sarawak,44,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,1381,8.832747041893189,3,lost_deposit
 1995-04-24,GE-09,Sarawak,P.178 Saratok,3,8PNS5,Lempeng @ Patrick Mangka Anak Laman,Patrick Mangka anak Laman (Lempeng),M,Bumi Sarawak,56,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,3462,22.14262871762072,2,lost
@@ -3763,7 +3763,7 @@ date,election,state,seat,ballot_order,candidate_uid,name_on_ballot,name,sex,ethn
 1999-11-29,GE-10,Sarawak,P.176 Sri Aman,2,58ZPW,Jimmy Lim @ Jimmy Donald,Jimmy Lim (Jimmy Donald),M,Chinese,54,BN,049-PBDS,PBDS,001-BN,BN,11439,74.84297304370584,1,won
 1999-11-29,GE-10,Sarawak,P.177 Lubok Antu,1,BHEK7,Jawah Anak Gerang,Jawah anak Gerang,M,Bumi Sarawak,45,BN,049-PBDS,PBDS,001-BN,BN,8759,80.68349299926308,1,won
 1999-11-29,GE-10,Sarawak,P.177 Lubok Antu,2,0KCT7,David Anak Jemut,David anak Jemut,M,Bumi Sarawak,-1,PKR,075-PKN,PKN,007-BA,BA,2097,19.31650700073692,2,lost
-1999-11-29,GE-10,Sarawak,P.178 Betong,1,RQBMG,Douglas Uggah Embas,Douglas Uggah Embas,M,Bumi Sarawak,43,BN,029-PBB,PBB,001-BN,BN,0,,1,won_uncontested
+1999-11-29,GE-10,Sarawak,P.178 Betong,1,RQBMG,Douglas Uggah Embas,Douglas Uggah Embas,M,Bumi Sarawak,44,BN,029-PBB,PBB,001-BN,BN,0,,1,won_uncontested
 1999-11-29,GE-10,Sarawak,P.179 Saratok,1,S2BPG,Datuk Peter Tinggom Ak. Kamarau,Peter Tinggom anak Kamarau,M,Bumi Sarawak,75,BN,015-SNAP,SNAP,001-BN,BN,10545,67.65253095528325,1,won
 1999-11-29,GE-10,Sarawak,P.179 Saratok,2,NSFYN,Idris Haji Bohari,Idris bin Bohari,M,Bumi Sarawak,37,PKR,075-PKN,PKN,007-BA,BA,5042,32.34746904471675,2,lost
 1999-11-29,GE-10,Sarawak,P.180 Kuala Rajang,1,4B2CN,Datuk Mohd Effendi Bin Norwawi,Mohd Effendi bin Norwawi,M,Bumi Sarawak,51,BN,029-PBB,PBB,001-BN,BN,14306,79.36314212803728,1,won
@@ -4215,7 +4215,7 @@ date,election,state,seat,ballot_order,candidate_uid,name_on_ballot,name,sex,ethn
 2004-03-21,GE-11,Sarawak,P.203 Lubok Antu,1,QHWJF,William Nyallau Badak,William Nyallau anak Badak,M,Bumi Sarawak,54,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,4927,41.44166876945075,2,lost
 2004-03-21,GE-11,Sarawak,P.203 Lubok Antu,2,BHEK7,Jawah Anak Gerang,Jawah anak Gerang,M,Bumi Sarawak,50,BN,049-PBDS,PBDS,001-BN,BN,6962,58.55833123054924,1,won
 2004-03-21,GE-11,Sarawak,P.204 Betong,1,TZJMR,Abang Zulkifli Abang Engkeh,Abang Zulkifli bin Abang Engkeh,M,Bumi Sarawak,44,SNAP,015-SNAP,SNAP,000-ALONE,ALONE,1895,14.023532894249982,2,lost
-2004-03-21,GE-11,Sarawak,P.204 Betong,2,RQBMG,Datuk Douglas Uggah Embas,Douglas Uggah Embas,M,Bumi Sarawak,48,BN,029-PBB,PBB,001-BN,BN,11618,85.97646710575002,1,won
+2004-03-21,GE-11,Sarawak,P.204 Betong,2,RQBMG,Datuk Douglas Uggah Embas,Douglas Uggah Embas,M,Bumi Sarawak,49,BN,029-PBB,PBB,001-BN,BN,11618,85.97646710575002,1,won
 2004-03-21,GE-11,Sarawak,P.205 Saratok,1,YD8Q1,Jelaing Mersat,Jelaing anak Mersat,M,Bumi Sarawak,56,BN,077-SPDP,SPDP,001-BN,BN,11995,72.94010337488598,1,won
 2004-03-21,GE-11,Sarawak,P.205 Saratok,2,1TYSA,Edmond Stanley Jugol,Edmond Stanley Jugol anak Benedict,M,Bumi Sarawak,55,SNAP,015-SNAP,SNAP,000-ALONE,ALONE,4450,27.059896625114018,2,lost
 2004-03-21,GE-11,Sarawak,P.206 Kuala Rajang,1,A6T1X,Datuk Wahab Dolah,Wahab bin Dolah,M,Bumi Sarawak,54,BN,029-PBB,PBB,001-BN,BN,0,,1,won_uncontested
@@ -4687,7 +4687,7 @@ date,election,state,seat,ballot_order,candidate_uid,name_on_ballot,name,sex,ethn
 2008-03-08,GE-12,Sarawak,P.202 Sri Aman,2,027A7,Masir Kujat,Masir anak Kujat,M,Bumi Sarawak,54,BN,080-PRS-SWK,PRS,001-BN,BN,9700,64.0348560866121,1,won
 2008-03-08,GE-12,Sarawak,P.203 Lubok Antu,1,0BV2D,Nicholas Bawin Anggat,Nicholas Bawin anak Anggat,M,Bumi Sarawak,50,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,5159,43.251173708920184,2,lost
 2008-03-08,GE-12,Sarawak,P.203 Lubok Antu,2,QHWJF,William Nyallau,William Nyallau anak Badak,M,Bumi Sarawak,58,BN,080-PRS-SWK,PRS,001-BN,BN,6769,56.748826291079816,1,won
-2008-03-08,GE-12,Sarawak,P.204 Betong,1,RQBMG,Douglas Uggah Embas,Douglas Uggah Embas,M,Bumi Sarawak,52,BN,029-PBB,PBB,001-BN,BN,13708,87.27319029731967,1,won
+2008-03-08,GE-12,Sarawak,P.204 Betong,1,RQBMG,Douglas Uggah Embas,Douglas Uggah Embas,M,Bumi Sarawak,53,BN,029-PBB,PBB,001-BN,BN,13708,87.27319029731967,1,won
 2008-03-08,GE-12,Sarawak,P.204 Betong,2,1TYSA,Edmund Stanley Jugol,Edmond Stanley Jugol anak Benedict,M,Bumi Sarawak,59,SNAP,015-SNAP,SNAP,000-ALONE,ALONE,1999,12.726809702680333,2,lost
 2008-03-08,GE-12,Sarawak,P.205 Saratok,1,YD8Q1,Jelaing Anak Mersat,Jelaing anak Mersat,M,Bumi Sarawak,60,BN,077-SPDP,SPDP,001-BN,BN,12470,76.81409387704818,1,won
 2008-03-08,GE-12,Sarawak,P.205 Saratok,2,3FXCG,Mohd Yahya Bin Abdullah,Mohd Yahya bin Abdullah,M,Bumi Sarawak,52,PKR,078-PKR,PKR,007-PR,PR,3764,23.18590612295183,2,lost
@@ -5255,7 +5255,7 @@ date,election,state,seat,ballot_order,candidate_uid,name_on_ballot,name,sex,ethn
 2013-05-05,GE-13,Sarawak,P.203 Lubok Antu,1,0BV2D,Nicholas Bawin Anggat,Nicholas Bawin anak Anggat,M,Bumi Sarawak,55,PKR,078-PKR,PKR,007-PR,PR,2530,16.872290763587863,3,lost
 2013-05-05,GE-13,Sarawak,P.203 Lubok Antu,2,QHWJF,William Nyallau,William Nyallau anak Badak,M,Bumi Sarawak,63,BN,080-PRS-SWK,PRS,001-BN,BN,8278,55.2050683561187,1,won
 2013-05-05,GE-13,Sarawak,P.203 Lubok Antu,3,48NH0,Larry Soon @ Larry Sng Wei Shien,Larry Soon @ Larry Sng Wei Shien,M,Chinese,34,SWP,065-SWP,SWP,000-ALONE,ALONE,4187,27.922640880293432,2,lost
-2013-05-05,GE-13,Sarawak,P.204 Betong,1,RQBMG,Douglas Uggah Embas,Douglas Uggah Embas,M,Bumi Sarawak,57,BN,029-PBB,PBB,001-BN,BN,15476,77.12932967854474,1,won
+2013-05-05,GE-13,Sarawak,P.204 Betong,1,RQBMG,Douglas Uggah Embas,Douglas Uggah Embas,M,Bumi Sarawak,58,BN,029-PBB,PBB,001-BN,BN,15476,77.12932967854474,1,won
 2013-05-05,GE-13,Sarawak,P.204 Betong,2,TSQRF,Cecilia Siti Una,Cecilia Siti Una,F,Bumi Sarawak,60,PKR,078-PKR,PKR,007-PR,PR,4589,22.87067032145527,2,lost
 2013-05-05,GE-13,Sarawak,P.205 Saratok,1,5AC0P,Ali Biju,Ali anak Biju,M,Bumi Sarawak,45,PKR,078-PKR,PKR,007-PR,PR,9519,43.6651376146789,2,lost
 2013-05-05,GE-13,Sarawak,P.205 Saratok,2,Y7DTR,Roseli Paleng,Roseli Paleng,M,Bumi Sarawak,74,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,681,3.1238532110091746,3,lost_deposit
@@ -24907,7 +24907,7 @@ date,election,state,seat,ballot_order,candidate_uid,name_on_ballot,name,sex,ethn
 1987-04-15,SE-05,Sarawak,N.47 Limbang,4,MX9FZ,Ali Bin Abdullah,Ali bin Abdullah,M,Bumi Sarawak,-1,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,89,0.9798524716503357,4,lost_deposit
 1987-04-15,SE-05,Sarawak,N.48 Lawas,1,RAZJ8,Labo Buaye' @ Michael Labo Buaye,Michael Labo Buaye,M,Bumi Sarawak,35,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,2912,40.84724365268621,2,lost
 1987-04-15,SE-05,Sarawak,N.48 Lawas,2,VRNMH,Anagku Yusof Bin Pgn. Bongsu,Awangku Yusof bin Pengiran Bongsu,M,Malay,-1,PERMAS,058-PERMAS,PERMAS,000-ALONE,ALONE,495,6.943470332444942,3,lost_deposit
-1987-04-15,SE-05,Sarawak,N.48 Lawas,3,Z6BPT,Tengah Bin Ali Hassan @ Tengah Bin Ali Hasan,Awang Tengah bin Ali Hasan,M,Bumi Sarawak,24,BN,029-PBB,PBB,001-BN,BN,3722,52.20928601486885,1,won
+1987-04-15,SE-05,Sarawak,N.48 Lawas,3,Z6BPT,Tengah Bin Ali Hassan @ Tengah Bin Ali Hasan,Awang Tengah bin Ali Hasan,M,Bumi Sarawak,32,BN,029-PBB,PBB,001-BN,BN,3722,52.20928601486885,1,won
 1991-09-27,SE-06,Sarawak,N.01 Tanjong Datu,1,93CPP,Datuk Ramsay Noel Jitam,Ramsay Noel Jitam,M,Bumi Sarawak,59,BN,013-SUPP,SUPP,001-BN,BN,5088,52.008586323213734,1,won
 1991-09-27,SE-06,Sarawak,N.01 Tanjong Datu,2,PNP3S,Aton Ak Kajit,Aton anak Kajit (Atan anak Kajik),M,Bumi Sarawak,39,PNRS,030-PNRS,PNRS,000-ALONE,ALONE,133,1.3595011755085353,4,lost_deposit
 1991-09-27,SE-06,Sarawak,N.01 Tanjong Datu,3,T3C62,Ahmed B. Abg. Ali,Ahmed bin Abang Ali,M,Malay,-1,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,268,2.739445977716447,3,lost_deposit
@@ -25073,7 +25073,7 @@ date,election,state,seat,ballot_order,candidate_uid,name_on_ballot,name,sex,ethn
 1991-09-27,SE-06,Sarawak,N.55 Limbang,2,HFKDP,Munir Haji Karim,Munir bin Karim,M,Bumi Sarawak,33,PERMAS,058-PERMAS,PERMAS,000-ALONE,ALONE,2160,19.688269073010662,3,lost
 1991-09-27,SE-06,Sarawak,N.55 Limbang,3,CAHWJ,Kong Sieng Kee,Kong Sieng Kee,M,Chinese,-1,DAP,021-DAP,DAP,000-ALONE,ALONE,179,1.6315741500319023,4,lost_deposit
 1991-09-27,SE-06,Sarawak,N.55 Limbang,4,FR7YV,Edward Guatee Ak Sundai,Edward Guatee Ak Sundai,M,Bumi Sarawak,39,PBDS,049-PBDS,PBDS,000-ALONE,ALONE,2819,25.695014128156046,2,lost
-1991-09-27,SE-06,Sarawak,N.56 Lawas,1,Z6BPT,Awang Tengah Ali Hasan,Awang Tengah bin Ali Hasan,M,Bumi Sarawak,28,BN,029-PBB,PBB,001-BN,BN,6076,71.40674579856623,1,won
+1991-09-27,SE-06,Sarawak,N.56 Lawas,1,Z6BPT,Awang Tengah Ali Hasan,Awang Tengah bin Ali Hasan,M,Bumi Sarawak,36,BN,029-PBB,PBB,001-BN,BN,6076,71.40674579856623,1,won
 1991-09-27,SE-06,Sarawak,N.56 Lawas,2,K5Y14,Baru Bian,Baru Bian,M,Bumi Sarawak,33,PBDS,049-PBDS,PBDS,000-ALONE,ALONE,2433,28.593254201433776,2,lost
 1996-09-07,SE-07,Sarawak,N.01 Tanjong Datu,1,1FKJF,Chen Yiew Zean,Chen Yiew Zean,M,Chinese,46,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,1851,24.07961493430467,2,lost
 1996-09-07,SE-07,Sarawak,N.01 Tanjong Datu,2,280J4,Jehim Ak Milos,Jehim anak Milos,M,Bumi Sarawak,42,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,568,7.389098477949785,3,lost_deposit
@@ -25105,7 +25105,7 @@ date,election,state,seat,ballot_order,candidate_uid,name_on_ballot,name,sex,ethn
 1996-09-07,SE-07,Sarawak,N.14 Bengoh,2,GPV96,Dr. Akaw Nonjep,Akaw anak Nonjep,M,Bumi Sarawak,58,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,181,1.546215615923458,4,lost_deposit
 1996-09-07,SE-07,Sarawak,N.14 Bengoh,3,766BJ,Dr. Jerip Ak Susil,Jerip anak Susil (Belek),M,Bumi Sarawak,39,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,4865,41.55988382026311,2,lost
 1996-09-07,SE-07,Sarawak,N.14 Bengoh,4,AKWDV,Wilfred Ahmin Gumung @ Amin Anak Gumug,Wilfred Ahmin Gumung (Amin anak Gumug),M,Bumi Sarawak,-1,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,348,2.972834443874936,3,lost_deposit
-1996-09-07,SE-07,Sarawak,N.15 Tarat,1,E1JG4,Roland Sagah Wee Inn,Roland Sagah Wee Inn,M,Bumi Sarawak,58,BN,029-PBB,PBB,001-BN,BN,0,,1,won_uncontested
+1996-09-07,SE-07,Sarawak,N.15 Tarat,1,E1JG4,Roland Sagah Wee Inn,Roland Sagah Wee Inn,M,Bumi Sarawak,41,BN,029-PBB,PBB,001-BN,BN,0,,1,won_uncontested
 1996-09-07,SE-07,Sarawak,N.16 Tebedu,1,HF8JD,Michael Manyun Ak Jawong,Michael Manyin anak Jawong,M,Bumi Sarawak,52,BN,029-PBB,PBB,001-BN,BN,4585,69.36459909228442,1,won
 1996-09-07,SE-07,Sarawak,N.16 Tebedu,2,MWYMP,Yusuf B. Abdullah (A) Bangau Ak Ukak,Yusuf bin Abdullah (Bangau anak Ukak),M,Bumi Sarawak,44,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,2025,30.63540090771558,2,lost
 1996-09-07,SE-07,Sarawak,N.17 Kedup,1,3C3XF,Frederick Bayoi Ak Manggie,Frederick Bayoi anak Manggie,M,Bumi Sarawak,53,BN,029-PBB,PBB,001-BN,BN,6978,69.1027926322044,1,won
@@ -25201,7 +25201,7 @@ date,election,state,seat,ballot_order,candidate_uid,name_on_ballot,name,sex,ethn
 1996-09-07,SE-07,Sarawak,N.59 Telang Usan,1,5KMM1,Kebing Wan,Kebing Wan,M,Bumi Sarawak,49,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,3554,53.92201486876043,1,won
 1996-09-07,SE-07,Sarawak,N.59 Telang Usan,2,BQ9S2,Robert Laing Anyie,Robert Laing Anyie,M,Bumi Sarawak,46,BN,029-PBB,PBB,001-BN,BN,3037,46.077985131239565,2,lost
 1996-09-07,SE-07,Sarawak,N.60 Limbang,1,T2AQH,James Wong Kim Min,James Wong Kim Min,M,Chinese,74,BN,015-SNAP,SNAP,001-BN,BN,0,,1,won_uncontested
-1996-09-07,SE-07,Sarawak,N.61 Lawas,1,Z6BPT,Tengah Bin Ali Hassin,Awang Tengah bin Ali Hasan,M,Bumi Sarawak,33,BN,029-PBB,PBB,001-BN,BN,0,,1,won_uncontested
+1996-09-07,SE-07,Sarawak,N.61 Lawas,1,Z6BPT,Tengah Bin Ali Hassin,Awang Tengah bin Ali Hasan,M,Bumi Sarawak,41,BN,029-PBB,PBB,001-BN,BN,0,,1,won_uncontested
 1996-09-07,SE-07,Sarawak,N.62 Ba'kelalan,1,F4ZVB,Judson Sakai Tagal,Judson Sakai Tagal,M,Bumi Sarawak,40,BN,015-SNAP,SNAP,001-BN,BN,0,,1,won_uncontested
 2001-09-27,SE-08,Sarawak,N.01 Tanjong Datu,1,GWPF1,Sulaiman Bin Aban,Sulaiman bin Aban,M,Malay,52,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,508,6.933260543196397,3,lost_deposit
 2001-09-27,SE-08,Sarawak,N.01 Tanjong Datu,2,MACHA,Teo Chung Chai,Teo Chung Chai,M,Chinese,44,DAP,021-DAP,DAP,000-ALONE,ALONE,394,5.377371366179882,4,lost_deposit
@@ -25243,7 +25243,7 @@ date,election,state,seat,ballot_order,candidate_uid,name_on_ballot,name,sex,ethn
 2001-09-27,SE-08,Sarawak,N.14 Bengoh,2,1DH8H,Dr. Patau Rubis,Patau anak Rubis,M,Bumi Sarawak,55,STAR,072-STAR-SWK,STAR,000-ALONE,ALONE,4608,36.470122675108826,2,lost
 2001-09-27,SE-08,Sarawak,N.15 Tarat,1,B5DNT,Tusa Lo Tai Chai,Tusa Lo Tai Chai,M,Chinese,60,STAR,072-STAR-SWK,STAR,000-ALONE,ALONE,1258,13.2728423718084,2,lost
 2001-09-27,SE-08,Sarawak,N.15 Tarat,2,EK3R3,Jeffry Gugui Jiman,Jeffry Gugui Jiman,M,Bumi Sarawak,-1,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,665,7.016248153618906,3,lost_deposit
-2001-09-27,SE-08,Sarawak,N.15 Tarat,3,E1JG4,Roland Sagah,Roland Sagah Wee Inn,M,Bumi Sarawak,63,BN,029-PBB,PBB,001-BN,BN,7555,79.7109094745727,1,won
+2001-09-27,SE-08,Sarawak,N.15 Tarat,3,E1JG4,Roland Sagah,Roland Sagah Wee Inn,M,Bumi Sarawak,46,BN,029-PBB,PBB,001-BN,BN,7555,79.7109094745727,1,won
 2001-09-27,SE-08,Sarawak,N.16 Tebedu,1,HF8JD,Michael Manyin Anak Jawong,Michael Manyin anak Jawong,M,Bumi Sarawak,57,BN,029-PBB,PBB,001-BN,BN,6096,82.07890130604551,1,won
 2001-09-27,SE-08,Sarawak,N.16 Tebedu,2,MWYMP,Yusuf @ Bangau Anak Ukak,Yusuf bin Abdullah (Bangau anak Ukak),M,Bumi Sarawak,49,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,1331,17.92109869395449,2,lost
 2001-09-27,SE-08,Sarawak,N.17 Kedup,1,3C3XF,Frederick Bayoi Anak Manggie,Frederick Bayoi anak Manggie,M,Bumi Sarawak,58,BN,029-PBB,PBB,001-BN,BN,8254,73.53229398663697,1,won
@@ -25371,7 +25371,7 @@ date,election,state,seat,ballot_order,candidate_uid,name_on_ballot,name,sex,ethn
 2001-09-27,SE-08,Sarawak,N.60 Limbang,1,GTMEN,Said Bin Mohidin,Said bin Mohidin,M,Malay,58,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,5109,46.89307021569527,2,lost
 2001-09-27,SE-08,Sarawak,N.60 Limbang,2,M8AGY,Richard Wong Shoon Fook,Richard Wong Shoon Fook,M,Chinese,50,BN,015-SNAP,SNAP,001-BN,BN,5668,52.023864157870584,1,won
 2001-09-27,SE-08,Sarawak,N.60 Limbang,3,QP0K7,Hamdan Bin Mohidin,Amran (Hamdan) bin Maidin (Mohidin),M,Malay,55,PKR,078-PKR,PKR,000-ALONE,ALONE,118,1.083065626434144,3,lost_deposit
-2001-09-27,SE-08,Sarawak,N.61 Lawas,1,Z6BPT,Tengah Bin Ali Hassin (Awang Tengah Bin Ali Hasan),Awang Tengah bin Ali Hasan,M,Bumi Sarawak,38,BN,029-PBB,PBB,001-BN,BN,6299,95.61323618700668,1,won
+2001-09-27,SE-08,Sarawak,N.61 Lawas,1,Z6BPT,Tengah Bin Ali Hassin (Awang Tengah Bin Ali Hasan),Awang Tengah bin Ali Hasan,M,Bumi Sarawak,46,BN,029-PBB,PBB,001-BN,BN,6299,95.61323618700668,1,won
 2001-09-27,SE-08,Sarawak,N.61 Lawas,2,V3PNG,Hj. Japar Bin Hj Suyut,Japar bin Suyut,M,Bumi Sarawak,40,PKR,078-PKR,PKR,000-ALONE,ALONE,289,4.386763812993321,2,lost_deposit
 2001-09-27,SE-08,Sarawak,N.62 Ba'kelalan,1,F4ZVB,Dr. Judson Sakai Tagal,Judson Sakai Tagal,M,Bumi Sarawak,45,BN,015-SNAP,SNAP,001-BN,BN,0,,1,won_uncontested
 2006-05-20,SE-09,Sarawak,N.01 Opar,1,QR2KK,Ranum Anak Mina,Ranum anak Mina,M,Bumi Sarawak,55,BN,013-SUPP,SUPP,001-BN,BN,3585,71.88690595548425,1,won
@@ -25388,7 +25388,7 @@ date,election,state,seat,ballot_order,candidate_uid,name_on_ballot,name,sex,ethn
 2006-05-20,SE-09,Sarawak,N.06 Tupong,1,ENGKR,Daud Bin Abdul Rahman,Daud bin Abdul Rahman,M,Bumi Sarawak,55,BN,029-PBB,PBB,001-BN,BN,6885,74.85322896281801,1,won
 2006-05-20,SE-09,Sarawak,N.06 Tupong,2,WT18Y,Ramlee Bin Mahtar,Ramlee bin Mahtar,M,Malay,43,PKR,078-PKR,PKR,000-ALONE,ALONE,2313,25.146771037182,2,lost
 2006-05-20,SE-09,Sarawak,N.07 Samariang,1,F7CQ0,Wan Zainal Abidin Bin Wan Senusi,Wan Zainal Abidin bin Wan Senusi,M,Bumi Sarawak,55,PKR,078-PKR,PKR,000-ALONE,ALONE,2877,34.906576073768505,2,lost
-2006-05-20,SE-09,Sarawak,N.07 Samariang,2,07QB7,Sharifah Hasidah Bt Sayeed Aman Ghazali,Sharifah Hasidah binti Sayeed Aman Ghazali,F,Bumi Sarawak,-1,BN,029-PBB,PBB,001-BN,BN,5365,65.0934239262315,1,won
+2006-05-20,SE-09,Sarawak,N.07 Samariang,2,07QB7,Sharifah Hasidah Bt Sayeed Aman Ghazali,Sharifah Hasidah binti Sayeed Aman Ghazali,F,Bumi Sarawak,37,BN,029-PBB,PBB,001-BN,BN,5365,65.0934239262315,1,won
 2006-05-20,SE-09,Sarawak,N.08 Satok,1,3NDDG,Mohamad Bin Jolhi,Mohamad bin Jolhi,M,Bumi Sarawak,47,PKR,078-PKR,PKR,000-ALONE,ALONE,1424,25.221395678356355,2,lost
 2006-05-20,SE-09,Sarawak,N.08 Satok,2,1376N,Dato Sri Abg Abd Rahman Zohari Bin Abg Openg,Abang Abdul Rahman Zohari bin Abang Openg (Abang Johari),M,Bumi Sarawak,56,BN,029-PBB,PBB,001-BN,BN,4222,74.77860432164364,1,won
 2006-05-20,SE-09,Sarawak,N.09 Padungan,1,WC8WW,Ng Kim Ho,Dominique Ng Kim Ho,M,Chinese,45,PKR,078-PKR,PKR,000-ALONE,ALONE,8002,54.857064509494755,1,won
@@ -25408,7 +25408,7 @@ date,election,state,seat,ballot_order,candidate_uid,name_on_ballot,name,sex,ethn
 2006-05-20,SE-09,Sarawak,N.15 Muara Tuang,3,R7HV6,Jong Nyuk Chan,Jong Nyuk Chan,M,Chinese,60,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,415,4.228652944772773,3,lost_deposit
 2006-05-20,SE-09,Sarawak,N.16 Bengoh,1,GPGDX,Mangan Anak Ngandok,Mangan anak Ngandok,M,Bumi Sarawak,52,SNAP,015-SNAP,SNAP,000-ALONE,ALONE,3552,32.02307969707898,2,lost
 2006-05-20,SE-09,Sarawak,N.16 Bengoh,2,766BJ,Jerip Anak Susil,Jerip anak Susil (Belek),M,Bumi Sarawak,49,BN,013-SUPP,SUPP,001-BN,BN,7540,67.97692030292103,1,won
-2006-05-20,SE-09,Sarawak,N.17 Tarat,1,E1JG4,Roland Sagah Wee Inn,Roland Sagah Wee Inn,M,Bumi Sarawak,68,BN,029-PBB,PBB,001-BN,BN,5854,69.26171320397539,1,won
+2006-05-20,SE-09,Sarawak,N.17 Tarat,1,E1JG4,Roland Sagah Wee Inn,Roland Sagah Wee Inn,M,Bumi Sarawak,51,BN,029-PBB,PBB,001-BN,BN,5854,69.26171320397539,1,won
 2006-05-20,SE-09,Sarawak,N.17 Tarat,2,VN7XF,Alex Saben Anak Nipong @ Nyipong,Alex Saben anak Nipong (Nyipong),M,Bumi Sarawak,62,SNAP,015-SNAP,SNAP,000-ALONE,ALONE,2598,30.73828679602461,2,lost
 2006-05-20,SE-09,Sarawak,N.18 Tebedu,1,DGQ89,Peter Anak Runin,Peter anak Runin,M,Bumi Sarawak,50,SNAP,015-SNAP,SNAP,000-ALONE,ALONE,1851,23.259612968082433,2,lost
 2006-05-20,SE-09,Sarawak,N.18 Tebedu,2,HF8JD,Michael Manyin Anak Jawong,Michael Manyin anak Jawong,M,Bumi Sarawak,62,BN,029-PBB,PBB,001-BN,BN,6107,76.74038703191756,1,won
@@ -25524,12 +25524,12 @@ date,election,state,seat,ballot_order,candidate_uid,name_on_ballot,name,sex,ethn
 2006-05-20,SE-09,Sarawak,N.67 Telang Usan,3,DCYCC,Lihan Jok,Lihan Jok,M,Bumi Sarawak,49,BN,029-PBB,PBB,001-BN,BN,4593,70.02591858515017,1,won
 2006-05-20,SE-09,Sarawak,N.68 Bukit Kota,1,3M1D8,Abdul Rahman Bin Ismail,Abdul Rahman bin Ismail,M,Bumi Sarawak,43,BN,029-PBB,PBB,001-BN,BN,5501,70.48046124279308,1,won
 2006-05-20,SE-09,Sarawak,N.68 Bukit Kota,2,GTMEN,Said Bin Mohidin,Said bin Mohidin,M,Malay,63,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,2272,29.10954516335682,2,lost
-2006-05-20,SE-09,Sarawak,N.68 Bukit Kota,3,71QFH,Ali Bin Abdullah,Ali bin Abdullah,M,Bumi Sarawak,-1,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,32,0.4099935938500961,3,lost_deposit
+2006-05-20,SE-09,Sarawak,N.68 Bukit Kota,3,71QFH,Ali Bin Abdullah,Ali bin Abdullah,M,Bumi Sarawak,51,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,32,0.4099935938500961,3,lost_deposit
 2006-05-20,SE-09,Sarawak,N.69 Batu Danau,1,CF0RK,Christopher Sawan Anak Jiram,Christopher Sawan anak Jiram,M,Bumi Sarawak,60,SNAP,015-SNAP,SNAP,000-ALONE,ALONE,1699,36.459227467811154,2,lost
 2006-05-20,SE-09,Sarawak,N.69 Batu Danau,2,AFDHT,Palu @ Paulus Palu Anak Gumbang,Palu @ Paulus Palu anak Gumbang,M,Bumi Sarawak,55,BN,077-SPDP,SPDP,001-BN,BN,2961,63.54077253218884,1,won
 2006-05-20,SE-09,Sarawak,N.70 Ba'kelalan,1,K5Y14,Baru Bian,Baru Bian,M,Bumi Sarawak,48,SNAP,015-SNAP,SNAP,000-ALONE,ALONE,1589,43.4984943881741,2,lost
 2006-05-20,SE-09,Sarawak,N.70 Ba'kelalan,2,DX3M3,Balang Rining,Balang Rining,M,Bumi Sarawak,50,BN,077-SPDP,SPDP,001-BN,BN,2064,56.5015056118259,1,won
-2006-05-20,SE-09,Sarawak,N.71 Bukit Sari,1,Z6BPT,Tengah Bin Ali Hassin,Awang Tengah bin Ali Hasan,M,Bumi Sarawak,43,BN,029-PBB,PBB,001-BN,BN,5596,93.03408146300914,1,won
+2006-05-20,SE-09,Sarawak,N.71 Bukit Sari,1,Z6BPT,Tengah Bin Ali Hassin,Awang Tengah bin Ali Hasan,M,Bumi Sarawak,51,BN,029-PBB,PBB,001-BN,BN,5596,93.03408146300914,1,won
 2006-05-20,SE-09,Sarawak,N.71 Bukit Sari,2,V3PNG,Japar Bin Suyut,Japar bin Suyut,M,Bumi Sarawak,45,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,321,5.336658354114713,2,lost_deposit
 2006-05-20,SE-09,Sarawak,N.71 Bukit Sari,3,HASPC,Mohamad Bin Haji Ibrahim,Mohamad bin Brahim,M,Malay,41,PKR,078-PKR,PKR,000-ALONE,ALONE,98,1.629260182876143,3,lost_deposit
 2011-04-16,SE-10,Sarawak,N.01 Opar,1,QR2KK,Ranum Anak Mina,Ranum anak Mina,M,Bumi Sarawak,60,BN,013-SUPP,SUPP,001-BN,BN,3360,57.30854511342316,1,won
@@ -25549,7 +25549,7 @@ date,election,state,seat,ballot_order,candidate_uid,name_on_ballot,name,sex,ethn
 2011-04-16,SE-10,Sarawak,N.05 Demak Laut,2,NBD0W,Ali Hossen Bin Abang,Ali Hossen bin Abang,M,Malay,47,PKR,078-PKR,PKR,007-PR,PR,1770,24.273176083379045,2,lost
 2011-04-16,SE-10,Sarawak,N.06 Tupong,1,NGWRA,Baharuddin @ Din Shah Bin Mokhsen,Baharuddin (Din Shah) bin Mokhsen,M,Bumi Sarawak,55,PKR,078-PKR,PKR,007-PR,PR,3753,31.127146056232895,2,lost
 2011-04-16,SE-10,Sarawak,N.06 Tupong,2,ENGKR,Daud Bin Abdul Rahman,Daud bin Abdul Rahman,M,Bumi Sarawak,60,BN,029-PBB,PBB,001-BN,BN,8304,68.87285394376711,1,won
-2011-04-16,SE-10,Sarawak,N.07 Samariang,1,07QB7,Sharifah Hasidah Bt Sayeed Aman Ghazali,Sharifah Hasidah binti Sayeed Aman Ghazali,F,Bumi Sarawak,-1,BN,029-PBB,PBB,001-BN,BN,8008,75.65422768068021,1,won
+2011-04-16,SE-10,Sarawak,N.07 Samariang,1,07QB7,Sharifah Hasidah Bt Sayeed Aman Ghazali,Sharifah Hasidah binti Sayeed Aman Ghazali,F,Bumi Sarawak,42,BN,029-PBB,PBB,001-BN,BN,8008,75.65422768068021,1,won
 2011-04-16,SE-10,Sarawak,N.07 Samariang,2,4N1K8,Zulrusdi Bin Mohamad Hol,Zulrusdi bin Mohamad Hol,M,Bumi Sarawak,43,PKR,078-PKR,PKR,007-PR,PR,2577,24.345772319319792,2,lost
 2011-04-16,SE-10,Sarawak,N.08 Satok,1,RS335,Ahmad Nazib Bin Johari,Ahmad Nazib bin Johari,M,Bumi Sarawak,35,PKR,078-PKR,PKR,007-PR,PR,1891,28.729869340625953,2,lost
 2011-04-16,SE-10,Sarawak,N.08 Satok,2,1376N,Abg Abd Rahman Zohari Bin Abg Openg,Abang Abdul Rahman Zohari bin Abang Openg (Abang Johari),M,Bumi Sarawak,61,BN,029-PBB,PBB,001-BN,BN,4691,71.27013065937405,1,won
@@ -25574,7 +25574,7 @@ date,election,state,seat,ballot_order,candidate_uid,name_on_ballot,name,sex,ethn
 2011-04-16,SE-10,Sarawak,N.16 Bengoh,3,YFNW8,Richard @ Peter A/L Margaret,Richard @ Peter a/l Margaret,M,Bumi Sarawak,49,SNAP,015-SNAP,SNAP,007-PR,PR,928,6.411053540587219,4,lost_deposit
 2011-04-16,SE-10,Sarawak,N.16 Bengoh,4,766BJ,Jerip Anak Susip,Jerip anak Susil (Belek),M,Bumi Sarawak,54,BN,013-SUPP,SUPP,001-BN,BN,8093,55.910189982728845,1,won
 2011-04-16,SE-10,Sarawak,N.17 Tarat,1,1XBYH,Peter Anak Mayau,Peter Ato anak Mayau,M,Bumi Sarawak,52,PKR,078-PKR,PKR,007-PR,PR,4292,38.50708774448233,2,lost
-2011-04-16,SE-10,Sarawak,N.17 Tarat,2,E1JG4,Roland Sageh Wee Inn,Roland Sagah Wee Inn,M,Bumi Sarawak,73,BN,029-PBB,PBB,001-BN,BN,6287,56.40588551946887,1,won
+2011-04-16,SE-10,Sarawak,N.17 Tarat,2,E1JG4,Roland Sageh Wee Inn,Roland Sagah Wee Inn,M,Bumi Sarawak,56,BN,029-PBB,PBB,001-BN,BN,6287,56.40588551946887,1,won
 2011-04-16,SE-10,Sarawak,N.17 Tarat,3,5B20T,Ateng Anak Jeros,Ateng anak Jeros,M,Bumi Sarawak,58,SNAP,015-SNAP,SNAP,007-PR,PR,567,5.087026736048807,3,lost_deposit
 2011-04-16,SE-10,Sarawak,N.18 Tebedu,1,8RR33,Kipli Bin Ale,Kipli bin Ale,M,Malay,37,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,260,2.8716589352772255,4,lost_deposit
 2011-04-16,SE-10,Sarawak,N.18 Tebedu,2,HF8JD,Michael Manyin Anak Jawong,Michael Manyin anak Jawong,M,Bumi Sarawak,67,BN,029-PBB,PBB,001-BN,BN,6196,68.43384139606805,1,won
@@ -25743,7 +25743,7 @@ date,election,state,seat,ballot_order,candidate_uid,name_on_ballot,name,sex,ethn
 2011-04-16,SE-10,Sarawak,N.69 Batu Danau,3,8PP2Q,Lawrence Cosmas Sunang Anak Simpang,Lawrence Cosmas Sunang anak Simpang,M,Bumi Sarawak,63,SNAP,015-SNAP,SNAP,007-PR,PR,140,2.7158098933074686,3,lost_deposit
 2011-04-16,SE-10,Sarawak,N.70 Ba'kelalan,1,C4C50,Willie Liau,Willie Liau,M,Bumi Sarawak,43,BN,077-SPDP,SPDP,001-BN,BN,2032,44.787304386158254,2,lost
 2011-04-16,SE-10,Sarawak,N.70 Ba'kelalan,2,K5Y14,Baru Bian,Baru Bian,M,Bumi Sarawak,53,PKR,078-PKR,PKR,007-PR,PR,2505,55.212695613841746,1,won
-2011-04-16,SE-10,Sarawak,N.71 Bukit Sari,1,Z6BPT,Tengah B. Ali Hassin,Awang Tengah bin Ali Hasan,M,Bumi Sarawak,48,BN,029-PBB,PBB,001-BN,BN,6018,86.30431664993546,1,won
+2011-04-16,SE-10,Sarawak,N.71 Bukit Sari,1,Z6BPT,Tengah B. Ali Hassin,Awang Tengah bin Ali Hasan,M,Bumi Sarawak,56,BN,029-PBB,PBB,001-BN,BN,6018,86.30431664993546,1,won
 2011-04-16,SE-10,Sarawak,N.71 Bukit Sari,2,V3PNG,Japar Bin Suyut,Japar bin Suyut,M,Bumi Sarawak,50,PKR,078-PKR,PKR,007-PR,PR,955,13.695683350064536,2,lost
 2016-05-07,SE-11,Sarawak,N.01 Opar,1,QR2KK,Ranum Anak Mina,Ranum anak Mina,M,Bumi Sarawak,65,BN,000-BEBAS,BEBAS,001-BN,BN,3665,50.06146701270319,1,won
 2016-05-07,SE-11,Sarawak,N.01 Opar,2,26N50,Niponi Anak Undek,Niponi anak Undek,M,Bumi Sarawak,54,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,1583,21.622729135364022,2,lost
@@ -25761,7 +25761,7 @@ date,election,state,seat,ballot_order,candidate_uid,name_on_ballot,name,sex,ethn
 2016-05-07,SE-11,Sarawak,N.06 Tupong,2,T6FMZ,Fazzrudin Abdul Rahman,Fazzrudin bin Abdul Rahman,M,Bumi Sarawak,41,BN,029-PBB,PBB,001-BN,BN,10942,79.12358088075783,1,won
 2016-05-07,SE-11,Sarawak,N.07 Samariang,1,XM5Q8,Ustaz Yusof Ahmad Sharkawi,Yusof Assidiqqi bin Ahmad Sharkawi,M,Malay,30,PAS,004-PAS,PAS,000-ALONE,ALONE,2035,16.654390703003518,2,lost
 2016-05-07,SE-11,Sarawak,N.07 Samariang,2,B2AT1,Nani Binti Sahari,Nani Bt Sahari,F,Malay,47,AMANAH,046-AMANAH,AMANAH,007-PH,PH,389,3.183566576642933,3,lost_deposit
-2016-05-07,SE-11,Sarawak,N.07 Samariang,3,07QB7,Sharifah Hasidah Bt Sayeed Aman Ghazali,Sharifah Hasidah binti Sayeed Aman Ghazali,F,Bumi Sarawak,-1,BN,029-PBB,PBB,001-BN,BN,9795,80.16204272035354,1,won
+2016-05-07,SE-11,Sarawak,N.07 Samariang,3,07QB7,Sharifah Hasidah Bt Sayeed Aman Ghazali,Sharifah Hasidah binti Sayeed Aman Ghazali,F,Bumi Sarawak,47,BN,029-PBB,PBB,001-BN,BN,9795,80.16204272035354,1,won
 2016-05-07,SE-11,Sarawak,N.08 Satok,1,11VSH,Mohamed Salleh Shawkatali,Mohamed Salleh bin Shawkatali,M,Malay,35,PKR,078-PKR,PKR,007-PH,PH,1809,20.8819115779753,2,lost
 2016-05-07,SE-11,Sarawak,N.08 Satok,2,1376N,Datuk Amar Abg Johari Tun Openg,Abang Abdul Rahman Zohari bin Abang Openg (Abang Johari),M,Bumi Sarawak,66,BN,029-PBB,PBB,001-BN,BN,6854,79.1180884220247,1,won
 2016-05-07,SE-11,Sarawak,N.09 Padungan,1,ZMF7Q,Wong King Wei,Wong King Wei,M,Chinese,36,DAP,021-DAP,DAP,007-PH,PH,9332,64.31426602343213,1,won
@@ -25797,7 +25797,7 @@ date,election,state,seat,ballot_order,candidate_uid,name_on_ballot,name,sex,ethn
 2016-05-07,SE-11,Sarawak,N.19 Mambong,2,766BJ,Jerip Anak Susil,Jerip anak Susil (Belek),M,Bumi Sarawak,59,BN,000-BEBAS,BEBAS,001-BN,BN,6161,52.95685061028021,1,won
 2016-05-07,SE-11,Sarawak,N.19 Mambong,3,QM9QP,Willie Anak Mongin,Willie anak Mongin,M,Bumi Sarawak,41,PKR,078-PKR,PKR,007-PH,PH,2645,22.7350868145092,3,lost
 2016-05-07,SE-11,Sarawak,N.20 Tarat,1,91B9E,Musa Anak Ngog,Musa anak Ngog,M,Bumi Sarawak,34,PKR,078-PKR,PKR,007-PH,PH,3029,26.387315968289922,2,lost
-2016-05-07,SE-11,Sarawak,N.20 Tarat,2,E1JG4,Roland Sagah,Roland Sagah Wee Inn,M,Bumi Sarawak,78,BN,029-PBB,PBB,001-BN,BN,8450,73.61268403171007,1,won
+2016-05-07,SE-11,Sarawak,N.20 Tarat,2,E1JG4,Roland Sagah,Roland Sagah Wee Inn,M,Bumi Sarawak,61,BN,029-PBB,PBB,001-BN,BN,8450,73.61268403171007,1,won
 2016-05-07,SE-11,Sarawak,N.21 Tebedu,1,HF8JD,Dato Sri Michael Manyin Anak Jawong,Michael Manyin anak Jawong,M,Bumi Sarawak,72,BN,029-PBB,PBB,001-BN,BN,7357,86.33963149865039,1,won
 2016-05-07,SE-11,Sarawak,N.21 Tebedu,2,CF1BQ,Alex Saben,Alex Saben anak Nipong @ Nyipong,M,Bumi Sarawak,72,PKR,078-PKR,PKR,007-PH,PH,1164,13.660368501349607,2,lost
 2016-05-07,SE-11,Sarawak,N.22 Kedup,1,FWQE0,Mark Murau Anak Sumon,Mark Murau anak Sumon,M,Bumi Sarawak,36,PBDS,049-PBDSB,PBDSB,000-ALONE,ALONE,168,2.1325209444021325,3,lost_deposit
@@ -25845,10 +25845,10 @@ date,election,state,seat,ballot_order,candidate_uid,name_on_ballot,name,sex,ethn
 2016-05-07,SE-11,Sarawak,N.34 Batang Ai,2,32VA4,Malcom Mussen Anak Lamoh,Malcolm Mussen anak Lamoh,M,Bumi Sarawak,57,BN,080-PRS-SWK,PRS,001-BN,BN,4884,74.20237010027347,1,won
 2016-05-07,SE-11,Sarawak,N.35 Saribas,1,GR7K0,Ricky @ Mohammad Razi Sitam,Mohammad Razi bin Sitam,M,Bumi Sarawak,43,BN,029-PBB,PBB,001-BN,BN,5963,79.57032292500668,1,won
 2016-05-07,SE-11,Sarawak,N.35 Saribas,2,QW6XX,Yakup Bin Daud,Yakup bin Daud,M,Malay,57,PKR,078-PKR,PKR,007-PH,PH,1531,20.42967707499333,2,lost
-2016-05-07,SE-11,Sarawak,N.36 Layar,1,V9X06,Gerald Rentap Jabu,Gerald Rentap Jabu,M,Bumi Sarawak,42,BN,029-PBB,PBB,001-BN,BN,3931,61.09729561703451,1,won
+2016-05-07,SE-11,Sarawak,N.36 Layar,1,V9X06,Gerald Rentap Jabu,Gerald Rentap Jabu,M,Bumi Sarawak,46,BN,029-PBB,PBB,001-BN,BN,3931,61.09729561703451,1,won
 2016-05-07,SE-11,Sarawak,N.36 Layar,2,YQK2F,Vernon Aji Kedit,Vernon Albert Kedit,M,Bumi Sarawak,49,PKR,078-PKR,PKR,007-PH,PH,2503,38.902704382965496,2,lost
 2016-05-07,SE-11,Sarawak,N.37 Bukit Saban,1,2594R,Noel Changgai Bucking,Noel Changgai Bucking,M,Bumi Sarawak,56,PKR,078-PKR,PKR,007-PH,PH,925,14.343309040161264,2,lost
-2016-05-07,SE-11,Sarawak,N.37 Bukit Saban,2,RQBMG,Douglas Uggah Embas,Douglas Uggah Embas,M,Bumi Sarawak,60,BN,029-PBB,PBB,001-BN,BN,5524,85.65669095983873,1,won
+2016-05-07,SE-11,Sarawak,N.37 Bukit Saban,2,RQBMG,Douglas Uggah Embas,Douglas Uggah Embas,M,Bumi Sarawak,61,BN,029-PBB,PBB,001-BN,BN,5524,85.65669095983873,1,won
 2016-05-07,SE-11,Sarawak,N.38 Kalaka,1,E2KBH,Abdul Wahab Aziz,Abdul Wahab bin Aziz,M,Bumi Sarawak,69,BN,029-PBB,PBB,001-BN,BN,3988,77.57245672048239,1,won
 2016-05-07,SE-11,Sarawak,N.38 Kalaka,2,Q5VBG,Jemat Panjang,Jemat Panjang,M,Bumi Sarawak,58,PKR,078-PKR,PKR,007-PH,PH,1153,22.427543279517604,2,lost
 2016-05-07,SE-11,Sarawak,N.39 Krian,1,5AC0P,Ali Anak Biju,Ali anak Biju,M,Bumi Sarawak,48,PKR,078-PKR,PKR,007-PH,PH,5388,58.9754816112084,1,won
@@ -25973,7 +25973,7 @@ date,election,state,seat,ballot_order,candidate_uid,name_on_ballot,name,sex,ethn
 2016-05-07,SE-11,Sarawak,N.80 Batu Danau,2,WCMB9,Ali Adap,Ali anak Adap,M,Bumi Sarawak,49,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,1427,24.633177973416192,2,lost
 2016-05-07,SE-11,Sarawak,N.81 Ba'kelalan,1,K5Y14,Baru Bian,Baru Bian,M,Bumi Sarawak,58,PKR,078-PKR,PKR,007-PH,PH,2858,55.19505600617999,1,won
 2016-05-07,SE-11,Sarawak,N.81 Ba'kelalan,2,C4C50,Willie Liau,Willie Liau,M,Bumi Sarawak,48,BN,077-SPDP,SPDP,001-BN,BN,2320,44.804943993820004,2,lost
-2016-05-07,SE-11,Sarawak,N.82 Bukit Sari,1,Z6BPT,Awang Tengah Bin Ali Hasan,Awang Tengah bin Ali Hasan,M,Bumi Sarawak,53,BN,029-PBB,PBB,001-BN,BN,0,,1,won_uncontested
+2016-05-07,SE-11,Sarawak,N.82 Bukit Sari,1,Z6BPT,Awang Tengah Bin Ali Hasan,Awang Tengah bin Ali Hasan,M,Bumi Sarawak,61,BN,029-PBB,PBB,001-BN,BN,0,,1,won_uncontested
 2021-12-18,SE-12,Sarawak,N.01 Opar,1,EGQ60,Bayang Ak Teron,Bayang anak Teron,M,Bumi Sarawak,59,SEDAR,111-SEDAR,SEDAR,000-ALONE,ALONE,160,2.0452511824108397,6,lost_deposit
 2021-12-18,SE-12,Sarawak,N.01 Opar,2,HYD89,Billy Anak Sujang,Billy anak Sujang,M,Bumi Sarawak,53,GPS,013-SUPP,SUPP,009-GPS,GPS,3659,46.77233797775789,1,won
 2021-12-18,SE-12,Sarawak,N.01 Opar,3,QR2KK,Ranum Anak Mina,Ranum anak Mina,M,Bumi Sarawak,70,PSB,099-PSB,PSB,000-ALONE,ALONE,1970,25.182155183433462,2,lost
@@ -25997,7 +25997,7 @@ date,election,state,seat,ballot_order,candidate_uid,name_on_ballot,name,sex,ethn
 2021-12-18,SE-12,Sarawak,N.06 Tupong,1,T6FMZ,Fazzrudin Bin Abdul Rahman,Fazzrudin bin Abdul Rahman,M,Bumi Sarawak,46,GPS,029-PBB,PBB,009-GPS,GPS,12544,85.24634726469588,1,won
 2021-12-18,SE-12,Sarawak,N.06 Tupong,2,1Y287,Chan Haong Yen,Chan Haong Yen,M,Chinese,31,PBK,097-PBK,PBK,000-ALONE,ALONE,836,5.681277607883112,3,lost_deposit
 2021-12-18,SE-12,Sarawak,N.06 Tupong,3,RS335,Ahmad Nazib Bin Johari,Ahmad Nazib bin Johari,M,Bumi Sarawak,45,PKR,078-PKR,PKR,007-PH,PH,1335,9.072375127421,2,lost_deposit
-2021-12-18,SE-12,Sarawak,N.07 Samariang,1,07QB7,Sharifah Hasidah Bt Sayeed Aman Ghazali,Sharifah Hasidah binti Sayeed Aman Ghazali,F,Bumi Sarawak,-1,GPS,029-PBB,PBB,009-GPS,GPS,11354,87.60802469135803,1,won
+2021-12-18,SE-12,Sarawak,N.07 Samariang,1,07QB7,Sharifah Hasidah Bt Sayeed Aman Ghazali,Sharifah Hasidah binti Sayeed Aman Ghazali,F,Bumi Sarawak,52,GPS,029-PBB,PBB,009-GPS,GPS,11354,87.60802469135803,1,won
 2021-12-18,SE-12,Sarawak,N.07 Samariang,2,V4CNM,Abang Halil,Abang Abdul Halil bin Abang Naili,M,Bumi Sarawak,61,AMANAH,046-AMANAH,AMANAH,007-PH,PH,1071,8.26388888888889,2,lost_deposit
 2021-12-18,SE-12,Sarawak,N.07 Samariang,3,5BRAG,Othman Bin Abdillah,Othman bin Abdillah,M,Bumi Sarawak,65,SEDAR,111-SEDAR,SEDAR,000-ALONE,ALONE,535,4.128086419753087,3,lost_deposit
 2021-12-18,SE-12,Sarawak,N.08 Satok,1,8SECS,Ibrahim Baki,Ibrahim bin Baki,M,Bumi Sarawak,62,GPS,029-PBB,PBB,009-GPS,GPS,6991,83.5844093735055,1,won
@@ -26058,7 +26058,7 @@ date,election,state,seat,ballot_order,candidate_uid,name_on_ballot,name,sex,ethn
 2021-12-18,SE-12,Sarawak,N.20 Tarat,2,PFGNS,Dadi @ Tiap Anak Juul,Dadi @ Tiap anak Juul,M,Bumi Sarawak,58,PSB,099-PSB,PSB,000-ALONE,ALONE,1492,13.830181683351872,2,lost
 2021-12-18,SE-12,Sarawak,N.20 Tarat,3,SX6R2,Edison Jamang,Edison anak Jamang,M,Bumi Sarawak,48,PBK,097-PBK,PBK,000-ALONE,ALONE,1182,10.956618464961068,4,lost_deposit
 2021-12-18,SE-12,Sarawak,N.20 Tarat,4,XAWTB,Bai @ Udin Anak Dungak,Bai anak Dungak @ Udin anak Dungak,M,Bumi Sarawak,65,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,169,1.5665554319614385,5,lost_deposit
-2021-12-18,SE-12,Sarawak,N.20 Tarat,5,E1JG4,Roland Sagah,Roland Sagah Wee Inn,M,Bumi Sarawak,83,GPS,029-PBB,PBB,009-GPS,GPS,6500,60.252131998516866,1,won
+2021-12-18,SE-12,Sarawak,N.20 Tarat,5,E1JG4,Roland Sagah,Roland Sagah Wee Inn,M,Bumi Sarawak,66,GPS,029-PBB,PBB,009-GPS,GPS,6500,60.252131998516866,1,won
 2021-12-18,SE-12,Sarawak,N.21 Tebedu,1,W5RA1,Senior Anak William Rade,Senior anak William Rade,M,Bumi Sarawak,62,PKR,078-PKR,PKR,007-PH,PH,610,7.420021895146575,4,lost_deposit
 2021-12-18,SE-12,Sarawak,N.21 Tebedu,2,0RJWM,Jonathan Lantik Ok,Jonathan Lantik anak Ok,M,Bumi Sarawak,63,PBK,097-PBK,PBK,000-ALONE,ALONE,614,7.468677776426226,3,lost_deposit
 2021-12-18,SE-12,Sarawak,N.21 Tebedu,3,468YX,Dr. Simon Sinang @ Sinang Anak Bada,Simon Sinang @ Sinang anak Bada,M,Bumi Sarawak,55,GPS,029-PBB,PBB,009-GPS,GPS,5082,61.81729716579491,1,won
@@ -26122,11 +26122,11 @@ date,election,state,seat,ballot_order,candidate_uid,name_on_ballot,name,sex,ethn
 2021-12-18,SE-12,Sarawak,N.35 Saribas,3,NA1A6,Cikgu Patek @ Patrick Haji Kamis,Patrick bin Kamis,M,Bumi Sarawak,57,PKR,078-PKR,PKR,007-PH,PH,1902,24.2540168324407,2,lost
 2021-12-18,SE-12,Sarawak,N.35 Saribas,4,RQQCF,Sim Min Leong,Sim Min Leong,M,Chinese,42,PBK,097-PBK,PBK,000-ALONE,ALONE,74,0.9436368273399643,4,lost_deposit
 2021-12-18,SE-12,Sarawak,N.35 Saribas,5,W5DER,Kurnaen Bin Boben,Kurnaen bin Boben,M,Bumi Sarawak,55,SEDAR,111-SEDAR,SEDAR,000-ALONE,ALONE,60,0.7651109410864576,5,lost_deposit
-2021-12-18,SE-12,Sarawak,N.36 Layar,1,V9X06,Gerald Rentap Jabu,Gerald Rentap Jabu,M,Bumi Sarawak,47,GPS,029-PBB,PBB,009-GPS,GPS,3891,67.75204596900575,1,won
+2021-12-18,SE-12,Sarawak,N.36 Layar,1,V9X06,Gerald Rentap Jabu,Gerald Rentap Jabu,M,Bumi Sarawak,51,GPS,029-PBB,PBB,009-GPS,GPS,3891,67.75204596900575,1,won
 2021-12-18,SE-12,Sarawak,N.36 Layar,2,ZK3H1,Isik Anak Utau,Isik anak Utau,M,Bumi Sarawak,58,PSB,099-PSB,PSB,000-ALONE,ALONE,1852,32.24795403099425,2,lost
 2021-12-18,SE-12,Sarawak,N.37 Bukit Saban,1,30SKA,Mikhail Mathew,Mikail Mathew bin Abdullah,M,Bumi Sarawak,50,PKR,078-PKR,PKR,007-PH,PH,136,1.9727299100667246,3,lost_deposit
 2021-12-18,SE-12,Sarawak,N.37 Bukit Saban,2,6EFNK,Andria Gelayan,Andria anak Dundang @ Andria Gelayan,M,Bumi Sarawak,64,PSB,099-PSB,PSB,000-ALONE,ALONE,1385,20.089933275311868,2,lost
-2021-12-18,SE-12,Sarawak,N.37 Bukit Saban,3,RQBMG,Douglas Uggah Embas,Douglas Uggah Embas,M,Bumi Sarawak,65,GPS,029-PBB,PBB,009-GPS,GPS,5373,77.9373368146214,1,won
+2021-12-18,SE-12,Sarawak,N.37 Bukit Saban,3,RQBMG,Douglas Uggah Embas,Douglas Uggah Embas,M,Bumi Sarawak,66,GPS,029-PBB,PBB,009-GPS,GPS,5373,77.9373368146214,1,won
 2021-12-18,SE-12,Sarawak,N.38 Kalaka,1,9W5QW,Linang Anak Chapum,Linang anak Chapum,M,Bumi Sarawak,55,PBK,097-PBK,PBK,000-ALONE,ALONE,457,8.502325581395349,3,lost_deposit
 2021-12-18,SE-12,Sarawak,N.38 Kalaka,2,D9VT5,Mohamad Bin Duri,Mohamad bin Duri,M,Bumi Sarawak,55,GPS,029-PBB,PBB,009-GPS,GPS,3893,72.42790697674418,1,won
 2021-12-18,SE-12,Sarawak,N.38 Kalaka,3,ZXQV2,John Antau Anak Linggang,John Antau anak Linggang,M,Bumi Sarawak,73,PSB,099-PSB,PSB,000-ALONE,ALONE,1025,19.069767441860467,2,lost
@@ -26320,9 +26320,177 @@ date,election,state,seat,ballot_order,candidate_uid,name_on_ballot,name,sex,ethn
 2021-12-18,SE-12,Sarawak,N.81 Ba'kelalan,3,QG60G,Pita Asut @ Peter Asut,Pita Asut @ Peter Asut,M,Bumi Sarawak,63,PBK,097-PBK,PBK,000-ALONE,ALONE,110,2.237591537835639,3,lost_deposit
 2021-12-18,SE-12,Sarawak,N.81 Ba'kelalan,4,TXW2S,Martin Labo,Martin Samuel Labo,M,Bumi Sarawak,65,PKR,078-PKR,PKR,007-PH,PH,57,1.1594792514239218,4,lost_deposit
 2021-12-18,SE-12,Sarawak,N.81 Ba'kelalan,5,K5Y14,Baru Bian,Baru Bian,M,Bumi Sarawak,63,PSB,099-PSB,PSB,000-ALONE,ALONE,2687,54.65825874694874,1,won
-2021-12-18,SE-12,Sarawak,N.82 Bukit Sari,1,Z6BPT,Awang Tengah Bin Ali Hasan,Awang Tengah bin Ali Hasan,M,Bumi Sarawak,58,GPS,029-PBB,PBB,009-GPS,GPS,6385,87.47773667625702,1,won
+2021-12-18,SE-12,Sarawak,N.82 Bukit Sari,1,Z6BPT,Awang Tengah Bin Ali Hasan,Awang Tengah bin Ali Hasan,M,Bumi Sarawak,66,GPS,029-PBB,PBB,009-GPS,GPS,6385,87.47773667625702,1,won
 2021-12-18,SE-12,Sarawak,N.82 Bukit Sari,2,YBJ52,Riyah Bin Basrah,Riyah bin Basrah,M,Bumi Sarawak,59,PBK,097-PBK,PBK,000-ALONE,ALONE,165,2.2605836415947387,3,lost_deposit
 2021-12-18,SE-12,Sarawak,N.82 Bukit Sari,3,1S87B,Alias Bin Mail,Alias bin Mail,M,Bumi Sarawak,68,PSB,099-PSB,PSB,000-ALONE,ALONE,749,10.26167968214824,2,lost_deposit
+2026-12-12,SE-13,Sarawak,N.01 Opar,1,HYD89,Billy Anak Sujang,Billy anak Sujang,M,Bumi Sarawak,58,GPS,013-SUPP,SUPP,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.01 Opar,2,EGQ60,Bayang Ak Teron,Bayang anak Teron,M,Bumi Sarawak,64,PBDS,049-PBDS-2,PBDS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.01 Opar,3,WSBVY,Jileng Kion,Jileng anak Kion,M,Bumi Sarawak,70,ASPIRASI,071-ASPIRASI,ASPIRASI,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.01 Opar,4,071Y7,Lim Nee Kon,Lim Nee Kon,M,Bumi Sarawak,61,DAP,021-DAP,DAP,007-PH,PH,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.02 Tasik Biru,1,9219J,Datuk Henry Harry Ak Jinep,Henry @ Harry anak Jinep,M,Bumi Sarawak,59,GPS,077-PDP,PDP,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.02 Tasik Biru,2,3MR0G,Jani Anak Unggu,Jani anak Unggu,M,Bumi Sarawak,50,PBDS,049-PBDS-2,PBDS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.03 Tanjong Datu,1,6GHNZ,Azizul Annuar Bin Adenan,Azizul Annuar bin Adenan,M,Malay,35,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,won_uncontested
+2026-12-12,SE-13,Sarawak,N.04 Pantai Damai,1,8WGZ0,Dr Abdul Rahman Bin Junaidi,Abdul Rahman bin Junaidi,M,Bumi Sarawak,65,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,won_uncontested
+2026-12-12,SE-13,Sarawak,N.05 Demak Laut,1,HXPYK,Dr. Hazland Bin Abg Hipni,Hazland bin Abang Hipni,M,Bumi Sarawak,61,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,won_uncontested
+2026-12-12,SE-13,Sarawak,N.06 Tupong,1,T6FMZ,Fazzrudin Bin Abdul Rahman,Fazzrudin bin Abdul Rahman,M,Bumi Sarawak,51,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,won_uncontested
+2026-12-12,SE-13,Sarawak,N.07 Samariang,1,07QB7,Sharifah Hasidah Bt Sayeed Aman Ghazali,Sharifah Hasidah binti Sayeed Aman Ghazali,F,Bumi Sarawak,57,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,won_uncontested
+2026-12-12,SE-13,Sarawak,N.08 Satok,1,8SECS,Ibrahim Baki,Ibrahim bin Baki,M,Bumi Sarawak,67,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,won_uncontested
+2026-12-12,SE-13,Sarawak,N.09 Padungan,1,72E2S,Chhan Cheng Kiat,Chhan Cheng Kiat,M,Chinese,49,PBK,097-PBK,PBK,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.09 Padungan,2,AG452,Wung Duk Ying,Wung Duk Ying,M,Chinese,40,GPS,013-SUPP,SUPP,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.09 Padungan,3,EG15W,Michael Kong Feng Nian,Michael Kong Feng Nian,M,Chinese,40,DAP,021-DAP,DAP,007-PH,PH,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.10 Pending,1,DXT7B,Tiong Ing Neng,Tiong Ing Neng,M,Chinese,32,PBK,097-PBK,PBK,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.10 Pending,2,733FS,Violet Yong Wui Wui,Violet Yong Wui Wui,F,Chinese,49,DAP,021-DAP,DAP,007-PH,PH,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.10 Pending,3,PG6NX,Wee Hong Seng,Wee Hong Seng,M,Chinese,64,GPS,013-SUPP,SUPP,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.11 Batu Lintang,1,1BTPJ,Peter John Jaban,Peter anak Jaban,M,Bumi Sarawak,62,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.11 Batu Lintang,2,CP7YP,See Chee How,See Chee How,M,Chinese,62,GPS,013-SUPP,SUPP,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.11 Batu Lintang,3,17BGZ,Voon Lee Shan,Voon Lee Shan,M,Chinese,71,PBK,097-PBK,PBK,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.11 Batu Lintang,4,NAC5F,Kelvin Yii Lee Wuen,Kelvin Yii Lee Wuen,M,Chinese,40,DAP,021-DAP,DAP,007-PH,PH,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.12 Kota Sentosa,1,HXQ85,Lue Cheng Hing,Lue Cheng Hing,M,Chinese,62,PBK,097-PBK,PBK,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.12 Kota Sentosa,2,J6A4Y,Yap Yau Sin,Yap Yau Sin,M,Chinese,60,GPS,013-SUPP,SUPP,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.12 Kota Sentosa,3,XSNEP,Chong Chieng Jen,Chong Chieng Jen,M,Chinese,55,DAP,021-DAP,DAP,007-PH,PH,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.13 Batu Kitang,1,HBG9M,Jordan Soo Tien Ren,Soo Tien Ren (Jordan),M,Chinese,29,DAP,021-DAP,DAP,007-PH,PH,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.13 Batu Kitang,2,ZX2E2,Lo Khere Chiang,Lo Khere Chiang,M,Chinese,66,GPS,013-SUPP,SUPP,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.14 Batu Kawah,1,MS6BX,Sim Kiat Leng,Sim Kiat Leng,M,Chinese,37,DAP,021-DAP,DAP,007-PH,PH,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.14 Batu Kawah,2,325A0,Dr. Sim Kui Hian,Sim Kui Hian,M,Chinese,61,GPS,013-SUPP,SUPP,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.15 Asajaya,1,4A1H8,Abd Karim Rahman Hamzah,Abdul Karim bin Rahman Hamzah,M,Bumi Sarawak,66,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,won_uncontested
+2026-12-12,SE-13,Sarawak,N.16 Muara Tuang,1,R6WE6,Fifie Karim,Dayang Nurfizawati binti Abang Abdul Karim (Fifie Karim),F,Malay,51,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,won_uncontested
+2026-12-12,SE-13,Sarawak,N.17 Stakan,1,M6KYZ,Hamzah Bin Brahim,Hamzah bin Brahim,M,Malay,52,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.17 Stakan,2,V203H,Atet Dego,Atet anak Dego,M,Bumi Sarawak,68,PBK,097-PBK,PBK,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.18 Serembu,1,VMJGF,Bego Anak Sepop,Bego anak Sepop @ Bego anak Sapok,M,Bumi Sarawak,62,PBDS,049-PBDS-2,PBDS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.18 Serembu,2,YR92K,Miro Anak Simuh,Miro anak Simuh,M,Bumi Sarawak,54,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.18 Serembu,3,Z28JR,Michael Thomas Anak Ason,Michael Thomas anak Ason,M,Bumi Sarawak,56,PBK,097-PBK,PBK,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.19 Mambong,1,5KN75,Sanjan Anak Daik,Sanjan anak Daik,M,Bumi Sarawak,66,PBDS,049-PBDS-2,PBDS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.19 Mambong,2,WRAPZ,Diog Anak Dios,Diog anak Dios,M,Bumi Sarawak,59,PBM,065-PBM,PBM,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.19 Mambong,3,2FYN1,Rangen Jamang,Rangen anak Jamang,M,Bumi Sarawak,65,PBK,097-PBK,PBK,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.19 Mambong,4,766BJ,Jerip Anak Susil,Jerip anak Susil (Belek),M,Bumi Sarawak,69,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.20 Tarat,1,5XMQA,Lebanon Anak Ero,Lebanon anak Ero,M,Bumi Sarawak,55,PBDS,049-PBDS-2,PBDS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.20 Tarat,2,E1JG4,Roland Sagah,Roland Sagah Wee Inn,M,Bumi Sarawak,71,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.21 Tebedu,1,7KZ16,Roland Anak Bangu,Roland anak Bangu,M,Bumi Sarawak,50,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.21 Tebedu,2,9BASK,Dr Anselm Anak Diye,Anselm anak Diye,M,Bumi Sarawak,62,PBK,097-PBK,PBK,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.21 Tebedu,3,468YX,Dr Simon Sinang @ Sinang Anak Bada,Simon Sinang @ Sinang anak Bada,M,Bumi Sarawak,60,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.21 Tebedu,4,CS0VW,Kembi Anak Rigong,Kembi anak Rigong,M,Bumi Sarawak,59,PBDS,049-PBDS-2,PBDS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.22 Kedup,1,K1T9Y,Martin Ben,Martin Ben (Maclaine Ben),M,Bumi Sarawak,64,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.22 Kedup,2,EFB5R,Dr. Stephen Morgan Ak. Sungan,Stephen anak Sungan,M,Bumi Sarawak,68,PBK,097-PBK,PBK,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.22 Kedup,3,G6PY5,Vincent Amis,Amis anak Kuntet (Vincent Amis),M,Bumi Sarawak,61,PBDS,049-PBDS-2,PBDS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.23 Bukit Semuja,1,HX181,Dominic Dado Anak Sagin,Dominic Dado anak Sagin,M,Bumi Sarawak,68,PBK,097-PBK,PBK,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.23 Bukit Semuja,2,KADG9,John Ilus,John anak Ilus,M,Bumi Sarawak,64,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.23 Bukit Semuja,3,KMD0E,Joannes Anak Ruba,Joannes anak Ruba,M,Bumi Sarawak,50,PBDS,049-PBDS-2,PBDS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.24 Sadong Jaya,1,SX6EG,Aidel Lariwoo,Aidel bin Lariwoo,M,Bumi Sarawak,54,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,won_uncontested
+2026-12-12,SE-13,Sarawak,N.25 Simunjan,1,Q232Q,Yussuf Chik,Yussuf bin Chik,M,Malay,45,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,won_uncontested
+2026-12-12,SE-13,Sarawak,N.26 Gedong,1,1376N,Datuk Patinggi Tan Sri Abg Abd Rahman Zohari,Abang Abdul Rahman Zohari bin Abang Openg (Abang Johari),M,Bumi Sarawak,76,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,won_uncontested
+2026-12-12,SE-13,Sarawak,N.27 Sebuyau,1,CBXWT,Dato Sri Haji Julaihi Bin Haji Narawi,Julaihi bin Narawi,M,Bumi Sarawak,71,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,won_uncontested
+2026-12-12,SE-13,Sarawak,N.28 Lingga,1,C5RET,Dayang Noorazah Bte Awang Sohor,Dayang Noorazah Bte Awang Sohor,F,Bumi Sarawak,38,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,won_uncontested
+2026-12-12,SE-13,Sarawak,N.29 Beting Maro,1,TFS50,Awg Nash Awg Sarbini,Awang Nashfarini bin Awang Sarbini,M,Malay,38,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,won_uncontested
+2026-12-12,SE-13,Sarawak,N.30 Balai Ringin,1,KN2DE,Snowdan Lawan,Snowdan Lawan,M,Bumi Sarawak,55,GPS,080-PRS-SWK,PRS,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.30 Balai Ringin,2,XXF79,Petrus Anak Simon Awan,Petrus anak Simon Awan,M,Bumi Sarawak,61,PBDS,049-PBDS-2,PBDS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.31 Bukit Begunan,1,1B59J,Jimmy Anak Uding,Jimmy anak Uding,M,Bumi Sarawak,54,PBDS,049-PBDS-2,PBDS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.31 Bukit Begunan,2,4RVBV,Mohd Melintang Bin Abdullah @ Melintang Anak Milet,Mohd Melintang bin Abdullah @ Melintang anak Milet,M,Bumi Sarawak,68,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.31 Bukit Begunan,3,VRAS8,Mong Ak Dagang,Mong anak Dagang,M,Bumi Sarawak,71,GPS,080-PRS-SWK,PRS,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.32 Simanggang,1,86HE4,Leonard Libau Anak Anol,Leonard Libau anak Anol,M,Bumi Sarawak,64,GPS,013-SUPP,SUPP,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.32 Simanggang,2,XA6T7,Walsin@Wilson Anak Entabang,Walsin @ Wilson anak Entabang,M,Bumi Sarawak,63,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.32 Simanggang,3,Q2RFQ,Peli Anak Aron,Peli anak Aron,M,Bumi Sarawak,78,PBK,097-PBK,PBK,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.33 Engkilili,1,V52NR,Johnichal Rayong,Johnichal Rayong anak Ngipa,M,Bumi Sarawak,64,GPS,013-SUPP,SUPP,009-GPS,GPS,0,,1,won_uncontested
+2026-12-12,SE-13,Sarawak,N.34 Batang Ai,1,32VA4,Datuk Dr. Malcolm Mussen Lamoh,Malcolm Mussen anak Lamoh,M,Bumi Sarawak,67,GPS,080-PRS-SWK,PRS,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.34 Batang Ai,2,EEN5M,John Linang Anak Mereejon,John Linang anak Mereejon,M,Bumi Sarawak,67,PBM,065-PBM,PBM,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.35 Saribas,1,GR7K0,Datuk Dr.Ricky@Mohammad Razi Sitam,Mohammad Razi bin Sitam,M,Bumi Sarawak,53,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,won_uncontested
+2026-12-12,SE-13,Sarawak,N.36 Layar,1,V9X06,Gerald Rentap Jabu,Gerald Rentap Jabu,M,Bumi Sarawak,56,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,won_uncontested
+2026-12-12,SE-13,Sarawak,N.37 Bukit Saban,1,RQBMG,Douglas Uggah Embas,Douglas Uggah Embas,M,Bumi Sarawak,71,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,won_uncontested
+2026-12-12,SE-13,Sarawak,N.38 Kalaka,1,BM7GD,Dr. Muhammad Syafiq Thomas Bin Abdullah,Muhammad Syafiq Thomas bin Abdullah,M,Bumi Sarawak,70,PBDS,049-PBDS-2,PBDS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.38 Kalaka,2,D9VT5,Mohamad Bin Duri,Mohamad bin Duri,M,Bumi Sarawak,60,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.39 Krian,1,F1XJP,Empati Anak Ningkan,Empati anak Ningkan,M,Bumi Sarawak,74,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.39 Krian,2,ZXQV2,John Antau Anak Linggang,John Antau anak Linggang,M,Bumi Sarawak,78,PBDS,049-PBDS-2,PBDS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.39 Krian,3,M57YQ,Friday Anak Belik,Friday anak Belik,M,Bumi Sarawak,67,GPS,077-PDP,PDP,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.39 Krian,4,JFKMZ,Edmund Uda Anak Maleng,Edmund Uda anak Maleng,M,Bumi Sarawak,58,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.40 Kabong,1,NX9Q8,Nor-E-Fadzwie Bin Salleh,Nor-E-Fadzwie bin Salleh,M,Malay,52,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.40 Kabong,2,SAZSH,Belitang Anak Abeng,Belitang anak Abeng,M,Bumi Sarawak,62,PBDS,049-PBDS-2,PBDS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.41 Kuala Rajang,1,FKE7H,Len Talif Salleh,Talif @ Len bin Salleh,M,Bumi Sarawak,73,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,won_uncontested
+2026-12-12,SE-13,Sarawak,N.42 Semop,1,K149T,Abdullah Bin Saidol,Abdullah bin Saidol,M,Bumi Sarawak,60,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,won_uncontested
+2026-12-12,SE-13,Sarawak,N.43 Daro,1,K9QG5,Dr Haji Safiee Bin Haji Ahmad,Safiee bin Ahmad,M,Bumi Sarawak,57,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,won_uncontested
+2026-12-12,SE-13,Sarawak,N.44 Jemoreng,1,WRNVT,Arshad Bin Mostapa,Arshad bin Mostapa,M,Bumi Sarawak,58,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.44 Jemoreng,2,HVN7S,Abdul Razak Siong,Abdul Hamid @ Abdul Razak bin Siong,M,Bumi Sarawak,68,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.44 Jemoreng,3,XJSQ0,Juanda Bin Jaya,Juanda bin Jaya,M,Bumi Sarawak,54,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.45 Repok,1,10FS9,Huang Tiong Sii,Huang Tiong Sii,M,Chinese,57,GPS,013-SUPP,SUPP,009-GPS,GPS,0,,1,won_uncontested
+2026-12-12,SE-13,Sarawak,N.46 Meradong,1,DRZKB,Ding Kuong Hiing,Ding Kuong Hiing,M,Chinese,71,GPS,013-SUPP,SUPP,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.46 Meradong,2,9A9MM,Roderick Wong Siew Lead,Roderick Wong Siew Lead,M,Chinese,36,DAP,021-DAP,DAP,007-PH,PH,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.47 Pakan,1,06BY3,Bruce Yee,Yee Chin Kui (Bruce Yee),M,Chinese,44,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.47 Pakan,2,XM544,William Mawan Ikom,William Mawan Ikom,M,Bumi Sarawak,77,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.47 Pakan,3,EEMW2,Tedong Anak Chakaw,Jamal bin Abdullah @ Tedong anak Gunda,M,Malay,65,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.48 Meluan,1,3M20C,Aren Anak Sempurai,Aren anak Sempurai,M,Bumi Sarawak,60,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.48 Meluan,2,S0A98,Rolland Duat Anak Jubin,Rolland Duat anak Jubin,M,Bumi Sarawak,61,GPS,077-PDP,PDP,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.49 Ngemah,1,71R2N,Alexander Donald,Alexander Donald,M,Bumi Sarawak,58,GPS,080-PRS-SWK,PRS,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.49 Ngemah,2,N9BA2,Anyi Anak Jana,Anyi anak Jana,M,Bumi Sarawak,62,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.49 Ngemah,3,AFE4Y,Tedwin Anak Beti,Tedwin anak Beti,M,Bumi Sarawak,64,PBDS,049-PBDS-2,PBDS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.50 Machan,1,39CG3,Allan Siden Gramong,Allan Siden Gramong,M,Bumi Sarawak,40,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.50 Machan,2,DX477,Satia Anak Brain,Satia anak Brain,M,Bumi Sarawak,64,PBDS,049-PBDS-2,PBDS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.51 Bukit Assek,1,HAT9G,Thomas Kiew,Thomas Kiew Heng Yew,M,Chinese,64,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.51 Bukit Assek,2,24K4M,Stanley Chiew,Chiew Sung Ngie,M,Chinese,49,DAP,021-DAP,DAP,007-PH,PH,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.51 Bukit Assek,3,MRGBS,Yii Ming Ching,Yii Ming Ching,F,Chinese,52,PBK,097-PBK,PBK,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.51 Bukit Assek,4,GPVWA,Chieng Jin Ek,Chieng Jin Ek,M,Chinese,51,GPS,013-SUPP,SUPP,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.52 Dudong,1,R66E2,Stanley Pua Anak Api@Japang,Stanley Pua anak Api @ Japang,M,Bumi Sarawak,63,PBDS,049-PBDS-2,PBDS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.52 Dudong,2,MMPK6,Dato Sri Tiong King Sing,Tiong King Sing,M,Chinese,65,GPS,077-PDP,PDP,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.53 Bawang Assan,1,VKWGB,Kevin Lau Kor Jie,Kevin Lau Kor Jie,M,Chinese,41,GPS,013-SUPP,SUPP,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.53 Bawang Assan,2,D9VGK,Alice Lau Kiong Yieng,Alice Lau Kiong Yieng,F,Chinese,45,DAP,021-DAP,DAP,007-PH,PH,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.54 Pelawan,1,CDNBF,Priscilla Lau,Priscilla Lau,F,Chinese,57,PBK,097-PBK,PBK,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.54 Pelawan,2,S760Y,Michael Tiang Ming Tee,Michael Tiang Ming Tee,M,Chinese,53,GPS,013-SUPP,SUPP,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.54 Pelawan,3,Z1JJM,Irene Wong Lee Ting,Irene Wong Lee Ting,F,Chinese,24,DAP,021-DAP,DAP,007-PH,PH,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.55 Nangka,1,GQHJW,Dr. Annuar Rapaee,Annuar bin Rapaee,M,Bumi Sarawak,63,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.55 Nangka,2,FVBDR,Tiong Ing Tung,Tiong Ing Tung,M,Chinese,58,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.55 Nangka,3,2F8MX,Kho Mung Ming,Kho Mung Ming,M,Chinese,48,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.55 Nangka,4,5WYQ6,Tieh Sing Ming,Tieh Sing Ming,M,Chinese,52,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.56 Dalat,1,1ZRT6,Dato Sri Hajah Fatimah Abdullah,Fatimah binti Abdullah,F,Chinese,69,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,won_uncontested
+2026-12-12,SE-13,Sarawak,N.57 Tellian,1,ED95C,Royston Bin Valentine,Royston bin Valentine,M,Bumi Sarawak,40,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,won_uncontested
+2026-12-12,SE-13,Sarawak,N.58 Balingian,1,9AMSF,Timah Anak Unchat,Timah anak Unchat,F,Bumi Sarawak,55,PBDS,049-PBDS-2,PBDS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.58 Balingian,2,T4DMK,Abdul Yakub Bin Arbi,Abdul Yakub bin Arbi,M,Bumi Sarawak,66,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.59 Tamin,1,CRAVR,Anthony Didy,Anthony Didy anak Entawamat,M,Bumi Sarawak,45,PBDS,049-PBDS-2,PBDS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.59 Tamin,2,7V5XQ,Ir Christopher Gira Sambang,Christopher Gira @ Gira Sambang,M,Bumi Sarawak,56,GPS,080-PRS-SWK,PRS,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.60 Kakus,1,WAWWM,Dato Sri John Sikie Anak Tayai,John Sikie anak Tayai,M,Bumi Sarawak,76,GPS,080-PRS-SWK,PRS,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.60 Kakus,2,B41NJ,Dr John Brian Anthony,John Brian Anthony anak Jeremy Guang,M,Bumi Sarawak,71,PBDS,049-PBDS-2,PBDS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.61 Pelagus,1,G60Y1,Cerisologo Anak Sabut,Cerisologo anak Sabut,M,Bumi Sarawak,58,GPS,080-PRS-SWK,PRS,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.61 Pelagus,2,48NH0,Larry Soon @ Larry Sng Wei Shien,Larry Soon @ Larry Sng Wei Shien,M,Chinese,47,PBM,065-PBM,PBM,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.62 Katibas,1,M3VYF,Lidam Anak Assan,Lidam anak Assan,M,Bumi Sarawak,61,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,won_uncontested
+2026-12-12,SE-13,Sarawak,N.63 Bukit Goram,1,WDABD,Jefferson Jamit Anak Unyat,Jefferson Jamit anak Unyat,M,Bumi Sarawak,68,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,won_uncontested
+2026-12-12,SE-13,Sarawak,N.64 Baleh,1,YP727,Liton Anak Manjah,Leighton anak Manjah,M,Bumi Sarawak,61,PBDS,049-PBDS-2,PBDS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.64 Baleh,2,C3PEE,Nicholas Kudi Anak Jantai,Nicholas Kudi anak Jantai Masing,M,Bumi Sarawak,41,GPS,080-PRS-SWK,PRS,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.65 Belaga,1,Q22FK,Liwan Lagang,Liwan Lagang,M,Bumi Sarawak,68,GPS,080-PRS-SWK,PRS,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.65 Belaga,2,KKQ0A,Richard Saging,Richard Saging,M,Bumi Sarawak,57,PBDS,049-PBDS-2,PBDS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.66 Murum,1,A42MH,Kennedy Chukpai Ugon,Kennedy Chukpai Ugon,M,Bumi Sarawak,58,GPS,080-PRS-SWK,PRS,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.66 Murum,2,Q1D2K,Ghosten Wan Imang,Ghosten Wan Imang,M,Bumi Sarawak,62,PBDS,049-PBDS-2,PBDS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.67 Jepak,1,7JJQC,Abdul Jalil,Abdul Jalil bin Bujang,M,Bumi Sarawak,67,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.67 Jepak,2,QPQ6F,Iskandar Bin Turkee,Iskandar bin Turkee,M,Bumi Sarawak,57,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.68 Tanjong Batu,1,C5D9Z,Chiew Chan Yew,Chiew Chan Yew,M,Chinese,39,DAP,021-DAP,DAP,007-PH,PH,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.68 Tanjong Batu,2,HT97H,Johnny Pang Leong Ming,Johnny Pang Leong Ming,M,Chinese,66,GPS,013-SUPP,SUPP,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.69 Kemena,1,EHQQV,Dato Sri Dr. Stephen Rundi Anak Utom,Stephen Rundi anak Utom,M,Bumi Sarawak,66,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.69 Kemena,2,W3BEC,Dr. Bernard Tahim Anak Bael,Bernard Tahim anak Bael,M,Bumi Sarawak,63,PBDS,049-PBDS-2,PBDS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.70 Samalaju,1,23X4G,Baba Emperan,Baba anak Emperan,M,Bumi Sarawak,59,PBDS,049-PBDS-2,PBDS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.70 Samalaju,2,5HK6S,Datuk Majang Anak Renggi,Majang anak Renggi,M,Bumi Sarawak,69,GPS,080-PRS-SWK,PRS,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.70 Samalaju,3,TF34W,Simon Petrus Anak Nyandang,Simon Petrus anak Nyandang,M,Bumi Sarawak,44,PBK,097-PBK,PBK,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.71 Bekenu,1,XWS75,Nurfatin Syafawani Binti Tahamat,Nurfatin Syafawani binti Tahamat,F,Bumi Sarawak,34,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,won_uncontested
+2026-12-12,SE-13,Sarawak,N.72 Lambir,1,6DSBX,Dr Ripin Lamat,Ripin bin Lamat,M,Bumi Sarawak,56,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,won_uncontested
+2026-12-12,SE-13,Sarawak,N.73 Piasau,1,1SY7F,Devora Chung Siew Yen,Chung Siew Yen,F,Chinese,38,PBK,097-PBK,PBK,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.73 Piasau,2,0GAHJ,Sebastian Ting Chiew Yew,Sebastian Ting Chiew Yew,M,Chinese,71,GPS,013-SUPP,SUPP,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.74 Pujut,1,8NAC1,Adam Yii Siew Sang,Yii Siew Sang,M,Chinese,70,GPS,013-SUPP,SUPP,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.74 Pujut,2,1AF9E,Voon Kai Foo,Voon Kai Foo,M,Chinese,33,DAP,021-DAP,DAP,007-PH,PH,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.74 Pujut,3,FGPGK,Leslie Ting Siong Ngiap,Leslie Ting Siong Ngiap,M,Chinese,44,PBK,097-PBK,PBK,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.75 Senadin,1,X7ESQ,Eric Ngieng,Ngieng Sheng Chung,M,Chinese,54,PBK,097-PBK,PBK,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.75 Senadin,2,GPVJR,Alan Ling,Alan Ling Sie Kiong,M,Chinese,43,DAP,021-DAP,DAP,007-PH,PH,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.75 Senadin,3,4R5BQ,Tibin Anak Sidu,Tibin anak Sidu,M,Bumi Sarawak,61,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.75 Senadin,4,1E7J7,Lee Kim Shin,Lee Kim Shin,M,Chinese,76,GPS,013-SUPP,SUPP,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.76 Marudi,1,7TFXK,Datuk Dr Penguang Manggil,Penguang anak Manggil,M,Bumi Sarawak,72,GPS,077-PDP,PDP,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.76 Marudi,2,85VE0,Jesica Sim,Jesica Sim,F,Chinese,32,PBDS,049-PBDS-2,PBDS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.77 Telang Usan,1,BKHG9,Tommy Jok,Tommy Raymond Jok,M,Bumi Sarawak,57,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.77 Telang Usan,2,TZXSK,Dennis Ngau,Dennis Ngau,M,Bumi Sarawak,58,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.77 Telang Usan,3,F17JJ,George Laeng,George Laeng,M,Bumi Sarawak,61,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.77 Telang Usan,4,JEXMV,Mary Jangin,Miri Janging @ Mary Jangin,F,Bumi Sarawak,51,PBDS,049-PBDS-2,PBDS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.78 Mulu,1,NWKQ4,Boyce Ngau Anyi,Boyce Ngau Anyi,M,Bumi Sarawak,69,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.78 Mulu,2,SA9SD,Damien Epoi Julie,Damien Epoi Julie,M,Bumi Sarawak,28,PBDS,049-PBDS-2,PBDS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.78 Mulu,3,NH86Q,Datuk Gerawat Gala,Gerawat Gala,M,Bumi Sarawak,69,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.79 Bukit Kota,1,71QFH,Hj Ali,Ali bin Abdullah,M,Bumi Sarawak,71,BEBAS,000-BEBAS,BEBAS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.79 Bukit Kota,2,3M1D8,Abdul Rahman Bin Ismail,Abdul Rahman bin Ismail,M,Bumi Sarawak,63,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.80 Batu Danau,1,WQZVP,Jack Anak Liam,Jack anak Liam,M,Bumi Sarawak,55,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.80 Batu Danau,2,05NXZ,Peri Anak Lusong,Peri anak Lusong,M,Bumi Sarawak,68,PBDS,049-PBDS-2,PBDS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.81 Ba'kelalan,1,K5Y14,Baru Bian,Baru Bian,M,Bumi Sarawak,68,GPS,077-PDP,PDP,009-GPS,GPS,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.81 Ba'kelalan,2,QG60G,Pita Asut @ Peter Asut,Pita Asut @ Peter Asut,M,Bumi Sarawak,68,PBDS,049-PBDS-2,PBDS,000-ALONE,ALONE,0,,1,pending
+2026-12-12,SE-13,Sarawak,N.82 Bukit Sari,1,Z6BPT,Awang Tengah Bin Ali Hasan,Awang Tengah bin Ali Hasan,M,Bumi Sarawak,71,GPS,029-PBB,PBB,009-GPS,GPS,0,,1,won_uncontested
 1957-10-26,BY-ELECTION,Perak,P.011 Sungei Perak Ulu,1,66JRY,Haji Meor Shamsudin bin Haji Meor Yahya,Meor Shamsudin bin Meor Yahya,M,Malay,40,PERIKATAN,001-UMNO,UMNO,001-PERIKATAN,PERIKATAN,12795,69.36463189851459,1,won
 1957-10-26,BY-ELECTION,Perak,P.011 Sungei Perak Ulu,2,WKTB4,Md. Sharif bin Babul,Shariff Babul,M,Malay,-1,PR,009-PR,PR,000-ALONE,ALONE,5651,30.635368101485415,2,lost
 1957-11-23,BY-ELECTION,Perak,P.014 Ipoh and Menglembu,1,6ZMJF,D. R. Seenivasagam,Dharma Raja Seenivasagam,M,Indian,32,PPP,006-PPP,PPP,000-ALONE,ALONE,5911,59.09818036392721,1,won

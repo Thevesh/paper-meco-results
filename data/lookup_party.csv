@@ -52,7 +52,8 @@ party_uid,party,party_name_en,party_name_bm,year_formed,year_end,notes
 047-SCCP,SCCP,Sabah Chinese Consolidated Party,Parti Cina Bersatu Sabah,1980,1989,Died off when majority of members formed LDP
 048-HAMIM,HAMIM,Malaysian Muslim People's Party,Parti Hizbul Muslimin Malaysia,1983,1995,Founded by Asri Muda after expulsion from PAS; died off after poor election results
 049-PBDS,PBDS,Parti Bansa Dayak Sarawak,Parti Bansa Dayak Sarawak,1983,2004,Founded by Leo Moggie after losing SNAP presidential election; dissolved in 2004 and eventually revived as PBDSB
-049-PBDSB,PBDSB,New Sarawak Dayak People's Party,Parti Bansa Dayak Sarawak Baru,2013,-1,Deregistered in 2019 for failure to submit returns to RoS; reinstated in 2020 on appeal
+049-PBDSB,PBDSB,New Sarawak Dayak People's Party,Parti Bansa Dayak Sarawak Baru,2013,2022,Deregistered in 2019 for failure to submit returns to RoS; reinstated in 2020 on appeal; renamed to PBDS in 2022
+049-PBDS-2,PBDS,Sarawak Dayak People's Party,Parti Bansa Dayak Sarawak,2022,-1,Renamed from PBDSB with RoS approval in August 2022; takes the name of the original PBDS but is a separate registration
 050-PLUS,PLUS,Sarawak United Labour Party,Parti Buruh Bersatu Sarawak,1983,1990,
 051-BERSEPADU,BERSEPADU,Sabah United Native People's Party,Parti Bersatu Rakyat Bumiputera Sabah,1984,1990,
 052-BERSIH,BERSIH,United Sabah People's Action Party,Parti Tindakan Rakyat Sabah Bersatu,1985,1990,
